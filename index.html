@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Rubi Mass Program — Workouts & Nutrition</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main class="container">
+  <header>
+    <h1>Rubi Mass Program • iPhone</h1>
+    <div class="sub">Light-only • EN UI • Exercise names EN + HE</div>
+  </header>
+
+  <div class="tabs">
+    <div id="tab-workouts" class="tab">Workouts</div>
+    <div id="tab-nutrition" class="tab inactive">Nutrition</div>
+  </div>
+
+  <section id="workouts">
+    <div class="stage-tabs">
+      <div data-stage="beginner" class="tab">Beginner<span class="pill blue">Now</span></div>
+      <div data-stage="advanced" class="tab inactive">Advanced<span class="pill orange">4m</span></div>
+      <div data-stage="pro" class="tab inactive">Pro<span class="pill red">12m+</span></div>
+    </div>
+    <div id="stage-holder"></div>
+  </section>
+
+  <section id="nutrition" style="display:none;">
+    <div class="stage-tabs">
+      <div data-nstage="beginner" class="tab">Beginner</div>
+      <div data-nstage="advanced" class="tab inactive">Advanced</div>
+      <div data-nstage="pro" class="tab inactive">Pro</div>
+    </div>
+    <div id="nutri-holder"></div>
+  </section>
+
+  <footer class="footer">Built for iPhone • Static HTML/CSS/JS • No build step</footer>
+</main>
+
+<script src="./script.js"></script>
+</body>
+</html>

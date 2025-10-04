@@ -1,0 +1,33 @@
+:root { color-scheme: light; --bg:#ffffff; --ink:#0f172a; --muted:#64748b; --panel:#f8fafc; --line:#e2e8f0; --blue:#3b82f6; --orange:#f59e0b; --red:#ef4444;}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family: ui-sans-serif, system-ui, -apple-system; }
+.container{max-width:420px;margin:0 auto;padding:14px;}
+h1{font-size:20px;margin:0 0 6px 0;}
+.sub{font-size:12px;color:var(--muted);}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:#e2e8f0;border-radius:14px;padding:6px;margin-top:10px;}
+.tab{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 10px;text-align:center;font-size:13px;cursor:pointer}
+.tab.inactive{background:transparent;opacity:.75}
+.stage-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;background:#e2e8f0;border-radius:14px;padding:6px;margin-top:10px;}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;margin:12px 0;overflow:hidden;}
+.card h3{font-size:15px;margin:0;padding:10px 12px;border-bottom:1px solid var(--line);}
+.section{padding: 2px 12px 10px;}
+.row{display:grid;grid-template-columns:1fr 110px 80px;gap:8px;padding:10px 0;border-bottom:1px solid var(--line);}
+.row:last-child{border-bottom:none}
+.small{font-size:12px;color:var(--muted)}
+.badge{display:inline-block;background:#e2e8f0;border-radius:999px;padding:2px 8px;font-size:11px;margin:8px 0;}
+select,input,button{font-size:12px}
+.select,.input{width:100%;border:1px solid #cbd5e1;border-radius:8px;padding:6px 8px;background:#fff}
+.link{font-size:12px;color:var(--ink);text-decoration:underline;}
+.footer{color:var(--muted);text-align:center;font-size:12px;margin:16px 0 6px}
+/* Accordion */
+details{border-top:1px dashed var(--line)}
+details summary{cursor:pointer;list-style:none;padding:10px 12px;font-weight:600}
+details[open] summary{background:#fff}
+details .wrap{padding:0 12px 8px}
+/* Stage accents */
+.accent-beginner h3{background: #dbeafe} /* light blue */
+.accent-advanced h3{background: #ffedd5} /* light orange */
+.accent-pro h3{background: #fee2e2} /* light red */
+.pill{display:inline-block;border-radius:999px;padding:2px 8px;font-size:11px;margin-left:8px;border:1px solid var(--line);}
+.pill.blue{background:#dbeafe}
+.pill.orange{background:#ffedd5}
+.pill.red{background:#fee2e2}
